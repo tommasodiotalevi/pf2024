@@ -429,7 +429,7 @@ inline std::ostream& operator<<(std::ostream& os, Complex const& c)
 \begin{frame}[fragile]{\code{friend} functions}
 
   \begin{itemize}
-  \item Sometimes a free function (e.g. \code{operator<<} needs private data
+  \item Sometimes a free function (e.g. \code{operator<<}) needs private data
     that are not exposed (or not exposed efficiently) via the public interface
   \item In that case it can be implemented as a \code{friend} free function
 
