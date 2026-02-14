@@ -1404,7 +1404,7 @@ template <typename Pointee> class UniquePtr
 \{
   Pointee* m_p;
  public:
-  explicit UniquePtr(Pointee* p = nullptr) : m_p{p} \{\}
+  explicit UniquePtr(Pointee* p = nullptr) : m_p\{p\}
   ~UniquePtr() \{ delete m_p; \}
   UniquePtr(UniquePtr const&) = delete;
   UniquePtr& operator=(UniquePtr const&) = delete;
